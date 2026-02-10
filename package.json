@@ -1,0 +1,13 @@
+{
+  "name": "jwt-rs512",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "keygen": "node keygen.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
